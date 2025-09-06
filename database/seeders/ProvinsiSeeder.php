@@ -1,0 +1,60 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class ProvinsiSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $provinsis = [
+            'Aceh',
+            'Sumatera Utara',
+            'Sumatera Barat',
+            'Riau',
+            'Kepulauan Riau',
+            'Jambi',
+            'Bengkulu',
+            'Sumatera Selatan',
+            'Lampung',
+            'Bangka Belitung',
+            'DKI Jakarta',
+            'Jawa Barat',
+            'Banten',
+            'Jawa Tengah',
+            'DI Yogyakarta',
+            'Jawa Timur',
+            'Bali',
+            'Nusa Tenggara Barat',
+            'Nusa Tenggara Timur',
+            'Kalimantan Barat',
+            'Kalimantan Tengah',
+            'Kalimantan Selatan',
+            'Kalimantan Timur',
+            'Kalimantan Utara',
+            'Sulawesi Utara',
+            'Sulawesi Tengah',
+            'Sulawesi Selatan',
+            'Sulawesi Tenggara',
+            'Gorontalo',
+            'Sulawesi Barat',
+            'Maluku',
+            'Maluku Utara',
+            'Papua',
+            'Papua Barat'
+        ];
+
+        foreach ($provinsis as $provinsi) {
+            DB::table('provinsis')->insert([
+                'nama' => $provinsi,
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+        }
+    }
+}
